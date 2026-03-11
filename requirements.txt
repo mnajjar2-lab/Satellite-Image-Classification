@@ -1,0 +1,7 @@
+streamlit
+rasterio
+scikit-learn
+joblib
+matplotlib
+pandas
+numpy
